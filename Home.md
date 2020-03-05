@@ -3,10 +3,10 @@ Welcome to the SAT-Track wiki!
 ### Content
 
 * [Project Statement](#1)
-* [Project Software & Source](#Project Sofware & Source)
-* [Project Documentation](#Project Documentation)
-* [Audit Pages](#Audit Pages)
-* [Group Members](#Group Members)
+* [Project Software & Source](#2)
+* [Project Documentation](#3)
+* [Audit Pages](#4)
+* [Group Members](#5)
 
 Test
  
@@ -59,7 +59,7 @@ Test
 * [How to use](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/How-to-use)
 * [Environment requirements](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Environment-Requirements)
 
-## Project Documentation <a name="Project Documentation"></a>
+## Project Documentation <a id="2"></a>
 
 (Need to edit)
 
@@ -75,7 +75,7 @@ Test
 * [Decision Log](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Decision-Log)
 * [Reflection Log](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Reflection-Log)
 
-## Audit Pages <a name="Audit Pages"></a>
+## Audit Pages <a id="3"></a>
 
 (Need to edit)
 
@@ -89,7 +89,7 @@ Test
 
 * [Audit 1](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Audit%201?)
 
-## Group Members <a name="Group Members"></a>
+## Group Members <a id="4"></a>
 
 (Need to edit)
 
