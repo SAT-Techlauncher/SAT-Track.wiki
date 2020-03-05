@@ -43,7 +43,7 @@ Test
 * [Project Stakeholder](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Project-Stakeholder)
 * [Cost & Risk](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Cost-&-Risk)
 
-## Project Software & Source <a name="Project Software & Source"></a>
+## Project Software & Source <a id="2"></a>
 
 (Need to edit)
 
@@ -59,7 +59,7 @@ Test
 * [How to use](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/How-to-use)
 * [Environment requirements](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Environment-Requirements)
 
-## Project Documentation <a id="2"></a>
+## Project Documentation <a id="3"></a>
 
 (Need to edit)
 
@@ -75,7 +75,7 @@ Test
 * [Decision Log](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Decision-Log)
 * [Reflection Log](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Reflection-Log)
 
-## Audit Pages <a id="3"></a>
+## Audit Pages <a id="4"></a>
 
 (Need to edit)
 
@@ -89,7 +89,7 @@ Test
 
 * [Audit 1](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Audit%201?)
 
-## Group Members <a id="4"></a>
+## Group Members <a id="5"></a>
 
 (Need to edit)
 
