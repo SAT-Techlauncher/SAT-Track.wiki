@@ -2,7 +2,7 @@ Welcome to the SAT-Track wiki!
 
 ### Content
 
-* [Project Statement](#Project Statement)
+* [Project Statement](#1)
 * [Project Software & Source](#Project Sofware & Source)
 * [Project Documentation](#Project Documentation)
 * [Audit Pages](#Audit Pages)
@@ -25,7 +25,7 @@ Test
 Test
  
 
-## Project Statement <a name="Project Statement"></a>
+## Project Statement <a id="1"></a>
 
 (Need to edit)
  
