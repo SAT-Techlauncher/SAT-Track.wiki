@@ -37,7 +37,7 @@ Test
  
 (Need to edit)
 
-* [Introduction & Background](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Introduction%20&%20Background?)
+* [Introduction & Background](../Introduction-&-Background)
 * [Problem & Requirement](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Problem-&-Requirement)
 * [User Story](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/User-Story)
 * [Project Stakeholder](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Project-Stakeholder)
