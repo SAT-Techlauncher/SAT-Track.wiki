@@ -37,11 +37,11 @@ Test
  
 (Need to edit)
 
-* [Introduction & Background](../Introduction-&-Background)
-* [Problem & Requirement](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Problem-&-Requirement)
-* [User Story](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/User-Story)
-* [Project Stakeholder](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Project-Stakeholder)
-* [Cost & Risk](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Cost-&-Risk)
+* [Introduction & Background](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Introduction-&-Background)
+* [Problem & Requirement](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Problem-&-Requirements)
+* [User Stories](https://github.com/SAT-Techlauncher/SAT-Track/wiki/User-Stories)
+* [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
+* [Cost & Risk](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Cost-&-Risk)
 
 ## Project Software & Source <a id="2"></a>
 
@@ -55,9 +55,9 @@ Test
  
 (Need to edit)
 
-* [Software Introduction](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Software%20Introduction?)
-* [How to use](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/How-to-use)
-* [Environment requirements](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Environment-Requirements)
+* [Software Introduction](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Software-Introduction)
+* [How To Use](https://github.com/SAT-Techlauncher/SAT-Track/wiki/How-To-Use)
+* [Environment Requirements](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Environment-Requirements)
 
 ## Project Documentation <a id="3"></a>
 
@@ -71,9 +71,9 @@ Test
 
 (Need to edit)
 
-* [Schedule](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Schedule)
-* [Decision Log](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Decision-Log)
-* [Reflection Log](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Reflection-Log)
+* [Schedule](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Schedule)
+* [Decision Log](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Decision-Log)
+* [Reflection Log](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Reflection-Log)
 
 ## Audit Pages <a id="4"></a>
 
@@ -87,7 +87,7 @@ Test
  
 (Need to edit)
 
-* [Audit 1](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Audit%201?)
+* [Audit 1](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Audit-1)
 
 ## Group Members <a id="5"></a>
 
@@ -101,6 +101,6 @@ Test
  
 (Need to edit)
 
-* [Member Introduction](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Member-Introduction)
+* [Member Introduction](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Member-Introduction)
 
-* [Group Role & Responsibility ](https://gitlab.cecs.anu.edu.au/u5643010/sat-track/wikis/Group-Role-&-Responsibility)
+* [Group Role & Responsibility ](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Group-Role-&-Responsibility)
