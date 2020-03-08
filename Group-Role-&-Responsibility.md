@@ -1,4 +1,4 @@
-** Group Role & Responsibility
+## Group Role & Responsibility
 
 | Uid | Name | Role| Responsibility|
 | ------ | ------ |------ | ------ |
