@@ -1,1 +1,1 @@
-[Reflection Log](https://docs.google.com/spreadsheets/d/1y2xrgmLaJfjZLd4oQADxrdEVPPOa3yGkNxsN3qiB5Uw/edit?usp=sharing)
+[Reflection Log](https://docs.google.com/document/d/1H6b3hLF-zcCs-XywuhyGHEVxRc8Rdtlpm5ot4yEE6-g/edit?usp=sharing)
