@@ -1,3 +1,5 @@
+[Home](https://github.com/SAT-Techlauncher/SAT-Track)
+
 ## Group Role & Responsibility
 
 | Uid | Name | Role| Responsibility|
