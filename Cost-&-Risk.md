@@ -9,4 +9,7 @@
 
 ### Project management risk
 #### The time cost exceeds expectations
-　　
+　　Time management is an important part of project management. Over the course of 9 weeks, we will systematically develop and refine each feature of the project. Maybe sometimes we get stuck on the implementation of a feature and it takes longer than we expected. Or sometimes development tools don't work as well as expected and can waste our time.
+
+#### Change of client requirements
+　　As the project progresses, client requirements may change. This will upset our original plan.
