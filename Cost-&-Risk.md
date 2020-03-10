@@ -13,3 +13,11 @@
 
 #### Change of client requirements
 　　As the project progresses, client requirements may change. This will upset our original plan.
+
+## Risk management
+### Technical risk
+　　After we finish the first part (data reading), we will study and investigate the hardware programming. We will explore reasonable ways to achieve this goal. We will write our difficulties in TRELLO and document our difficulties and solutions.
+### Time cost risk
+　　We need a detailed plan for how long the current phase will take. The most important thing is that each team member should complete their own tasks on time, and everyone should strictly follow the schedule. As far as we can, we should try to control such risks. If it's beyond our current capabilities, we'll have a meeting and discuss the solution.
+### Change of client requirements　
+　　When this happens, we will actively negotiate with the client to find an alternative solution.　
