@@ -14,7 +14,7 @@ There are three subsystems of our system:
 * data receiver system
 * data storage system.
 
-## Subsystem: 
+### Subsystem: 
 
 * Hardware controlling system is a software to control aerial locating satellites accurately, receive data from satellites and send them back to the data receiver system. 
 * Then the data receiver system gets data from hardware, does some logic process and sends them to the data storage system. It's a host-slave computer relationship between the former two subsystems. 
