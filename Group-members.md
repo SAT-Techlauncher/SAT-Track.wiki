@@ -2,7 +2,7 @@
 
 ## Group members
 
-| Uid | Name | Role | Speciality | Responsibility|
+| Uid | Name | Tech Role | Non-tech role  | Speciality|
 | ------ | ------ |------ | ------ | ------ |
 | u6153112 | Weihan Zhang|web design & development | Data science, web design||
 | u6744888 | Zian Li| | Mathematical modelling, web design and development||
