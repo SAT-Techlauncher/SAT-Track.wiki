@@ -37,29 +37,15 @@
 
 
 What was the problem?
-What’s the causes?
-Possible solutions?
-Members didn’t contribute equally
-1.   Lack of leadership
-2.   Lack of accountability
-Weekly stand up
-The delegation of tasks is publicly viewed
 
-Inconsistent communication
-1.   Not every member installed Slack
-2.   Some members always skip the meeting
-Everyone install slack on both phone and laptop 
-Setting rules for meeting 
+* Members didn’t contribute equally
 
-Inconsistent documentation
-1.  Lack of management
-Assigning one main person to maintain the necessary document
+* Inconsistent communication
 
-Team progress declined after the second audit
-1.   Lack of concrete plan
-2.   Lack of communication in the mid break
-Stick to the plan 
-Communication continues during the mid break
+* Inconsistent documentation
+
+* Team progress declined after the second audit
+
 
 
 ## Reference & Other sources:
