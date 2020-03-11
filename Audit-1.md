@@ -1,20 +1,26 @@
 ## 1. Introduction and background (Nathaniel)
 
-## 2. Progress and Output (Anzi Li)
+## 2. Goals and Output (Anzee Li)
+
+* Hardware controlling system
+
+* Data receiver system
+
+* Data storage system
 
 ## 3. Communication (Weihan Zhang)
 
-1. Using slack for daily communication within the group, and client.
+* Using slack for daily communication within the group, and client.
 
-2. Using email for notification.
+* Using email for notification.
 
-3. Using Github to upload code and documentation.
+* Using Github to upload code and documentation.
 
-4. Holding group and client meetings every week.
+* Holding group and client meetings every week.
 
-5. Communicating with remote group members in the first two weeks.
+* Communicating with remote group members in the first two weeks.
 
-6. communicating with, and managing the expectations of stakeholders.
+* communicating with, and managing the expectations of stakeholders.
 
 ## 4. Decision Making (Yuntao Zhang)
 
@@ -24,3 +30,15 @@
 　　2. When a team member feels stressed, the other team members have the obligation to enlighten him and help him out.
 　　3. When one team member is stuck on a problem, the other team members should actively provide technical assistance.
 ## 6. Reflection and Future Work (Guopeng Wen)
+
+## Other sources:
+
+* [Satellite Track Web](https://celestrak.com/NORAD/elements/)
+
+* [N2YO](https://www.n2yo.com/)
+
+* [NASA Satellite Orbit](https://earthobservatory.nasa.gov/features/OrbitsCatalog)
+
+* [Type of Orbits](https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits)
+
+* [NASA Geosynchronous Orbit](https://www.nasa.gov/audience/forstudents/5-8/features/geo_feature_5_8.html)
