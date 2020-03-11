@@ -1,12 +1,12 @@
-Welcome to the SAT-Track wiki!
+Welcome to the SAT-Track wiki! This is where all the documentation relating to our project can be found either using the sidebar or the groupings below.
 
-### Content
-
-* [Project Statement](#1)
-* [Project Software & Source](#2)
-* [Project Documentation](#3)
-* [Audit Pages](#4)
-* [Group Members](#5)
+### Contents
+* [Statement of Work](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Statement-of-Work)
+* [Project Statement](#2)
+* [Project Software & Source](#3)
+* [Project Documentation](#4)
+* [Audit Pages](#5)
+* [Group Members](#6)
 
 ## Project Statement <a id="1"></a>
 
