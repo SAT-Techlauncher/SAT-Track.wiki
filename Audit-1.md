@@ -33,6 +33,7 @@
 
 * When one team member is stuck on a problem, the other team members should actively provide technical assistance.
 ## 6. Reflection and Future Work (Guopeng Wen)
+* As we have all been joined techlauncher previously, it is important to reflect on those previous experiences and learn from them. Similar problems may occur in our team, so having a document where we all share our experiences and strategies to solve them can help us significantly if they do arise.
 
 ## Reference & Other sources:
 
