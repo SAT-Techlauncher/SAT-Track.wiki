@@ -1,5 +1,11 @@
 ## 1. Introduction and background (Nathaniel)
 
+* Elevator Pitch
+
+* Background of project
+
+* Stakeholder background
+
 ## 2. Goals and Output (Anzee Li)
 
 * Hardware controlling system
