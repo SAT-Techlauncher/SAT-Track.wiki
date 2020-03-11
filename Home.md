@@ -15,6 +15,7 @@ Welcome to the SAT-Track wiki!
 * [User Stories](https://github.com/SAT-Techlauncher/SAT-Track/wiki/User-Stories)
 * [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 * [Cost & Risk](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Cost-&-Risk)
+* [Our Goals](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Our-goals)
 
 ## Project Software & Source <a id="2"></a>
 
@@ -28,8 +29,9 @@ Welcome to the SAT-Track wiki!
 * [Decision Log](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Decision-Log)
 * [Reflection Log](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Reflection-Log)
 * [Meeting Minutes](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Meeting-Minutes)
-* [Schedule](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Schedule)
+
 
 ## Group Members <a id="5"></a>
 
 * [Group Members](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Group-members)
+* [Schedule](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Schedule)
