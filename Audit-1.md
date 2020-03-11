@@ -35,6 +35,33 @@
 ## 6. Reflection and Future Work (Guopeng Wen)
 * As we have all been joined techlauncher previously, it is important to reflect on those previous experiences and learn from them. Similar problems may occur in our team, so having a document where we all share our experiences and strategies to solve them can help us significantly if they do arise.
 
+
+What was the problem?
+What’s the causes?
+Possible solutions?
+Members didn’t contribute equally
+1.   Lack of leadership
+2.   Lack of accountability
+Weekly stand up
+The delegation of tasks is publicly viewed
+
+Inconsistent communication
+1.   Not every member installed Slack
+2.   Some members always skip the meeting
+Everyone install slack on both phone and laptop 
+Setting rules for meeting 
+
+Inconsistent documentation
+1.  Lack of management
+Assigning one main person to maintain the necessary document
+
+Team progress declined after the second audit
+1.   Lack of concrete plan
+2.   Lack of communication in the mid break
+Stick to the plan 
+Communication continues during the mid break
+
+
 ## Reference & Other sources:
 
 * [Satellite Track Web](https://celestrak.com/NORAD/elements/)
