@@ -22,7 +22,7 @@
 
 * communicating with, and managing the expectations of stakeholders.
 
-## 4. Decision Making (Yuntao Zhang)
+## 4. Decision Making (Seb Zhang)
 
 * We will record every decision making discussion process and results into decision log, that is, recording what decisions we made and the reasons why we decided this.
 
