@@ -24,6 +24,12 @@
 
 ## 4. Decision Making (Yuntao Zhang)
 
+* We will record every decision making discussion process and results into decision log, that is, recording what decisions we made and the reasons why we decided this.
+
+* In every decision making process, we will identify the problems, gather information and feedbacks from stakeholders and team members, then find alternative solutions and finally make decisions, which follows the 7 steps decision making process (UMass Dartmouth, 2016).
+
+* The member who records our meetings takes charge for maintainig and updating the decision log regularly to make sure that once we meet problems, we can review the whole process of our decision making and refine our decisions to solve those problems.
+
 ## 5. Teamwork (Tian Ye)
 　　In the whole project, each team member has his own role and responsibility. But sometimes, personally, we get stuck on something. Or sometimes some of the team members cannot participate in the group work for a period of time because of their personal affairs. In order to ensure the smooth progress of the group work, other members of our team will volunteer to help him finish his work.
 
@@ -59,3 +65,5 @@ What was the problem?
 * [Type of Orbits](https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits)
 
 * [NASA Geosynchronous Orbit](https://www.nasa.gov/audience/forstudents/5-8/features/geo_feature_5_8.html)
+
+* [University of Massachusetts Dartmouth](https://www.umassd.edu/media/umassdartmouth/fycm/decision_making_process.pdf)
