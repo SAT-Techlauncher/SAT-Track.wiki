@@ -6,7 +6,10 @@ Our final goal of the project in this semester is that delivering a deployable m
 After our client meeting and group meeting, we designed the first version system architecture as follow:
 
 
-* System: There are three subsystems of our system: (1) hardware controlling system, (2) data receiver system and (3) data storage system.
+* System: There are three subsystems of our system: 
+(1) hardware controlling system
+(2) data receiver system
+(3) data storage system.
 
 * Subsystem: (1) Hardware controlling system is a software to control aerial locating satellites accurately, receive data from satellites and send them back to the data receiver system. (2) Then the data receiver system gets data from hardware, does some logic process and sends them to the data storage system. It's a host-slave computer relationship between the former two subsystems. (3) Finally, the data storage system will store satellite data and information into the database and show them to our user-interface. It's a server-client structure as we usually see on the Internet.
 
