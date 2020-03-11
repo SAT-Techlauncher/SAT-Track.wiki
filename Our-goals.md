@@ -1,3 +1,6 @@
+[Home](https://github.com/SAT-Techlauncher/SAT-Track)
+
+## Goals
 Our final goal of the project in this semester is that delivering a deployable minimal viable product. In our product, the user inputs a satellite name or id and the system will get some metadata from external systems and control our aerial device pointing to the corresponding satellite. Then the device will receive and return data signals from the satellite and the system will store those data in the database and show them to users. 
 
 After our client meeting and group meeting, we designed the first version system architecture as follow:
