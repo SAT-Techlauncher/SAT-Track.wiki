@@ -31,7 +31,7 @@
 　　3. When one team member is stuck on a problem, the other team members should actively provide technical assistance.
 ## 6. Reflection and Future Work (Guopeng Wen)
 
-## Other sources:
+## Reference & Other sources:
 
 * [Satellite Track Web](https://celestrak.com/NORAD/elements/)
 
