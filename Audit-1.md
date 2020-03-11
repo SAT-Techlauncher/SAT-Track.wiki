@@ -38,13 +38,13 @@
 
 What was the problem?
 
-* Members didn’t contribute equally
+* Members didn’t contribute equally : weekly standup; delegation of tasks is publicly viewed
 
-* Inconsistent communication
+* Inconsistent communication : everyone installs slack; setting rules for meeting
 
-* Inconsistent documentation
+* Inconsistent documentation: assign one main person to maintain neccessary document
 
-* Team progress declined after the second audit
+* Team progress declined after the second audit: create a concrete plan at the early stage
 
 
 
