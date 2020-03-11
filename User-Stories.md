@@ -8,4 +8,5 @@ As our client (Clearbox Systems) is the only end user, we expect to have a rathe
 | U3| As a user, I want a simple application so that I can input and display useful data.|
 | U4| As a user, I want a hardware component so that I can find and track the satellite according to the data from web application.|
 | U5| As a user, I want a hardware component so that it can accurately manoeuvre a directional antenna.|
-| U6| As a user, I want a system so that it could anticipate the satellite when offline.|
+| U6| As a user, I want a system so that it could anticipate the satellite path when offline.|
+| U6| As a user, I want a system so that it could refresh the TLE data automatically when connect to the internet.|
