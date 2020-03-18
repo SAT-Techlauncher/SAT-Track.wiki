@@ -1,1 +1,2 @@
 * [Week 2](https://anu365-my.sharepoint.com/:w:/g/personal/u6687875_anu_edu_au/EY0oJ5BZOXhIqyparu1LlXgBx-vU6ALtPI9-7M9CKrWvqQ?e=BVr2xP)
+* [Week 3](https://anu365-my.sharepoint.com/:w:/g/personal/u6687875_anu_edu_au/ER7zWKj5cg1OkIGzQunXvdQB_6b75on2Aa8eJDt66ycAhA?e=1T61kD)
