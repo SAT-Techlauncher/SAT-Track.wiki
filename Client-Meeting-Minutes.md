@@ -3,3 +3,5 @@
 Meeting minutes can be found at the following google drive doc links until a better, less cluttered way of storing them on GitHub is found. (Likely through the use of custom wiki sidebars)
 
 [Meeting Minutes 10/03/20](https://docs.google.com/document/d/1AUfbaC9F-nhGDDOMQnMLoD1V2IKAeps9DNDMQUUd2rU/edit?usp=sharing)
+
+[Meeting Minutes 17/03/20] (https://docs.google.com/document/d/1U7Z0mjoe6ChEGoRj6c9xG-XdqZL8Eo_czqICtLKtUgc/edit?usp=sharing)
