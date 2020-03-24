@@ -5,3 +5,5 @@ Meeting minutes can be found at the following google drive doc links until a bet
 [Meeting Minutes 10/03/20](https://docs.google.com/document/d/1AUfbaC9F-nhGDDOMQnMLoD1V2IKAeps9DNDMQUUd2rU/edit?usp=sharing)
 
 [Meeting Minutes 17/03/20](https://docs.google.com/document/d/1U7Z0mjoe6ChEGoRj6c9xG-XdqZL8Eo_czqICtLKtUgc/edit?usp=sharing)
+
+[Meeting Minutes 20/03/20](https://docs.google.com/document/d/1IeoPmSGph0Bq9X_VgKO-zMlNw4CfBpqN0Lc7caQKtF0/edit?usp=sharing)
