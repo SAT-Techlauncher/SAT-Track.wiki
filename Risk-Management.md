@@ -8,8 +8,8 @@
 　　Due to the existing level of understanding, scientific knowledge and other existing conditions, unforeseeable and insurmountable technical difficulties may occur, resulting in the partial failure of research and development. This is most likely to happen in the hardware programming part of our project. The detailed plan is [here](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit?usp=sharing). 
 
 
+
 ### Non-Technical risk
-#### The time cost exceeds expectations
 　　Time management is an important part of project management. Over the course of 9 weeks, we will systematically develop and refine each feature of the project. Maybe sometimes we get stuck on the implementation of a feature and it takes longer than we expected. Or sometimes development tools don't work as well as expected and can waste our time. In addition, under the situation of rapid evolving of COVID-19, we also made the plan to deal with this siutation. The detailed plan for managing non-tech risk is [here](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit#gid=1562931247). 
 
 
