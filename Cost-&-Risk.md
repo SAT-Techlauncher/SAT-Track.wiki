@@ -22,4 +22,4 @@
 ### Change of client requirements　
 　　When this happens, we will actively negotiate with the client to find an alternative solution.　
 
-[Technical Risk Management](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit?usp=sharing)
+[Non-Technical Risk Management](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit#gid=1562931247)
