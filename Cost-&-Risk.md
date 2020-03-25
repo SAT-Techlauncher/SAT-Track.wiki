@@ -21,3 +21,5 @@
 　　We need a detailed plan for how long the current phase will take. The most important thing is that each team member should complete their own tasks on time, and everyone should strictly follow the schedule. As far as we can, we should try to control such risks. If it's beyond our current capabilities, we'll have a meeting and discuss the solution.
 ### Change of client requirements　
 　　When this happens, we will actively negotiate with the client to find an alternative solution.　
+
+[Sat-Tracking Risk Management](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit?usp=sharing)
