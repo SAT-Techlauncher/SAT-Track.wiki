@@ -22,4 +22,4 @@
 ### Change of client requirements　
 　　When this happens, we will actively negotiate with the client to find an alternative solution.　
 
-[Sat-Tracking Risk Management](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit?usp=sharing)
+[Technical Risk Management](https://docs.google.com/spreadsheets/d/1tnnpPXGk__dCxKl4Qr_t0ED5kKMaM2KQahS9Lm9Vkpo/edit?usp=sharing)
