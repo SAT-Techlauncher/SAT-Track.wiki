@@ -1,3 +1,5 @@
+[Home](https://github.com/SAT-Techlauncher/SAT-Track)
+
 ## Past Tasks - Ye Tian:
 
 Documentation: Based on the feedback of Audit 1, revised kinds of the document on our landing page. Such as decision log, Gantt chart, reflection log and so on. (all team members)
