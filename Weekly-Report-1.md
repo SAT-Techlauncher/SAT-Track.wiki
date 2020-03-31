@@ -1,4 +1,5 @@
 Past Tasks - Ye Tian:
+
 Documentation: Based on the feedback of Audit 1, revised kinds of the document on our landing page. Such as decision log, Gantt chart, reflection log and so on. (all team members)
 Project research: Researched kinds of information that might be used in our project. 
 
