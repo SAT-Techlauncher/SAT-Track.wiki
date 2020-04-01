@@ -4,7 +4,7 @@
 
 ## 1. What has happened since the last time we met? IE. which tasks were worked on and by whom? That is, what was everyone doing? u6612257 (Guopeng Wen)
 
-Since the last tutorial, we got almost 2 weeks to do our project. Last week, Anzee and Ye completed getting the function of the satellite azimuth angle and elevation angle. Guopeng and Weihan generated the ER diagram for the database. Yuntao has done the user login system and finished the web-page design. And this week, Guopeng and Weihan are building Elasticsearch and code for interacting. If we can get the raspberry PI, Nathaniel will setup the operating system. Anzee and Ye have done the data collection method and now we can use crawlers to get website data. Yuntao already starts the task of inputting satellite ID to obtain data on the webpage which is our next week's task in our plan.
+Since the last tutorial, we got almost 2 weeks to do our project. Last week, Anzee and Ye completed getting the function of the satellite azimuth angle and elevation angle. Guopeng and Weihan generated the ER diagram for the database. Yuntao has done the user login system and finished the web-page design. And this week, Guopeng and Weihan are building Elasticsearch and code for interacting. Nathaniel finished the testing outline for acceptance testing. Nathaniel also set up the environment for the Raspberry Pi. Anzee and Ye have done the data collection method and now we can use crawlers to get website data. Yuntao already starts the task of inputting satellite ID to obtain data on the webpage which is our next week's task in our plan.
 
 
 ## 2. Was it according to the plan? u6631954 (Yuntao Zhang)
