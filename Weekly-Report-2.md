@@ -28,9 +28,11 @@ As the amount of deployed satellites each year continues to increase, there is a
 
 
 
-Commentary on the team we are shadowing(MFA):
+## Commentary on the team we are shadowing(MFA):
+
 It seems that our shadow team didn't do much last week. At least their landing page doesn't show much progress on their project. Maybe they didn't change their plans because of last week's suspension, or maybe they didn't update their documents in time. All in all, there's very little I can say about this because I really can't get their project progress.
 
 
-Commentary on the team that we are being shadowed(Professional Services):
+## Commentary on the team that we are being shadowed(Professional Services):
+
 For artsource global group, they finished the deliverables, after discussed with their client, their deliverables contain 3 parts, the design, technical and documentation, which is quite clear. Furthermore, they unload the stage 1 Task documents, they defined the tasks for the first stage and assigned them to the team members. And from their Meeting Minutes can be seen, they have begun to design and complete the web page, as well as the design of the database, search feature part and verification part. They also update the decision log, meeting minutes and reflection log.
