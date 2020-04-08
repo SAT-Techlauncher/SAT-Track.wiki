@@ -34,4 +34,3 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 ## Group Members <a id="5"></a>
 
 * [Group Members](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Group-members)
-* [Schedule](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Schedule)
