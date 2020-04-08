@@ -10,7 +10,6 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 
 ## Project Statement <a id="1"></a>
 
-* [Introduction & Background](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Introduction-&-Background)
 * [Problem & Requirement](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Problem-&-Requirements)
 * [User Stories](https://github.com/SAT-Techlauncher/SAT-Track/wiki/User-Stories)
 * [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
