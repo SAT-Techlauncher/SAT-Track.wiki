@@ -28,6 +28,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Decision Log](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Decision-Log)
 * [Reflection Log](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Reflection-Log)
 * [Meeting Minutes](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Meeting-Minutes)
+* [Design Document](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Design-Document)
 
 
 
