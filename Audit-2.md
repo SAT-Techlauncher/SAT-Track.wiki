@@ -1,5 +1,1 @@
-## 5. Teamwork (Tian Ye)
-　　Our team work records are all in Gantt chart, which records the team work allocation, each person's weekly tasks, and the start and completion time of tasks in detail. \
-　　Based on the timeline on Gantt chart, before each week's work starts, we will sort out and inspect everyone's work to ensure that the implementation of the function is in line with the client's requirements. The weekly inspection in the group allow us to find some problems and change them. \
-　　In terms of work distribution, in order to ensure that the workload is equal for everyone, we also consider the completion of everyone's task. For example, if a team member only uses one week to complete his two-week task. In the next week, in addition to improving the function according to the client's opinion. He will be assigned to help other team members implement other functions. \
-　　There are also times in the project when a team member fail to make progress because some functions are difficult to achieve. When it happens, the requirement in our team for him is to inform others on Slack and ask for help. If he only inform others of the situation on the day of the group inspection, he will be marked as "not participating " this week. Fortunately, this hasn’t happened yet.
+1
