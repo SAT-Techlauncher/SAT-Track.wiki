@@ -7,9 +7,9 @@
 We had three tasks in last week, which are satellite name search from webpage and API building. The table below describes how we worked on the tasks:
 
 Tasks	                                       
-1.	Satellite name search from webpage (Yuntao Zhang, Zian Li, Nathaniel McGrath)
-2.	Built an API to control the hardware(Not fully completed) (Ye Tian, Weihan Zhang, Guopeng Wen)
-3.      Early poster design concepts (Nathaniel McGrath)
+1.    Satellite name search from webpage (Yuntao Zhang, Zian Li, Nathaniel McGrath)
+2.    Built an API to control the hardware(Not fully completed) (Ye Tian, Weihan Zhang, Guopeng Wen)
+3.    Early poster design concepts (Nathaniel McGrath)
 
 The Raspberry Pi arrived last Friday thankfully and so we did not have to switch around our tasks. The shipping delays risk is still not over though as it also applies to our client’s ability to obtain the motors and other parts they were working on obtaining as well.
 
