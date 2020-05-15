@@ -2,7 +2,7 @@
 
 ## Weekly Reports
 
-* [Weekly Report - 26 MArch](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Report-1)
+* [Weekly Report - 26 March](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Report-1)
 * [Weekly Report - 2 April](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Report-2)
 * [Weekly Report - 9 April](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Report-3)
 * [Weekly Report - 16 April](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Report-4)
