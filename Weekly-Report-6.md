@@ -37,9 +37,9 @@ The original plan for the coming week is to work on the hardware part, however, 
 
 The table below describes our plan for next week:
 
-Tasks	Assigned Members
+Tasks
 1.	Discuss the possible adjustments for the final deliverable with client	(All Members)
-2.	Work on the alternatives or stick to the plan if the shipment arrives at the end of this week	 (All Members)
+2.	Work on the alternatives or stick to the plan if the shipment arrives at the end of this week(All Members)
 3.	Begin development of final poster	（Nathaniel McGrath)
 4.	Begin work on video presentation plan/output	(All members)
 
