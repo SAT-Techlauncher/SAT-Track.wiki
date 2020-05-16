@@ -1,6 +1,6 @@
 [Home](https://github.com/SAT-Techlauncher/SAT-Track)
 
-[Reflection v1.0 ](https://docs.google.com/document/d/1H6b3hLF-zcCs-XywuhyGHEVxRc8Rdtlpm5ot4yEE6-g/edit?usp=sharing)
+[Reflection on previous projects ](https://docs.google.com/document/d/1H6b3hLF-zcCs-XywuhyGHEVxRc8Rdtlpm5ot4yEE6-g/edit?usp=sharing)
 
 [Continuous Reflective Document](https://docs.google.com/document/d/1CIoo56z2tpXMLvsEJOrMgEqtPT-cZddIsgsQ2JYKW-Q/edit?usp=sharing)
 
