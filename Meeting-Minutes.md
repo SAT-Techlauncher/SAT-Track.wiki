@@ -20,7 +20,7 @@ Meeting minutes can be found at the following google drive doc links until a bet
 
 [Meeting Minutes 08/05/20](https://docs.google.com/document/d/1_YvQjcAugYgYzL3-mRgw7iqOIjill1jcM9qkx1ui7vg/edit?usp=sharing)
 
-[Meeting Minutes](https://docs.google.com/document/d/1KxJobFNUuSEdYUHGPvSLCZZ0MljmMVbATMnj73ZHyYU/edit?usp=sharing)
+[Meeting Minutes 09/05/20](https://docs.google.com/document/d/1KxJobFNUuSEdYUHGPvSLCZZ0MljmMVbATMnj73ZHyYU/edit?usp=sharing)
 
 [Meeting Minutes](https://docs.google.com/document/d/1LarNmpKTWsTPhkxIOQClOGIcTWPMSrUCcksLmTDQAd4/edit?usp=sharing)
 
