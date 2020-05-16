@@ -16,7 +16,7 @@ Meeting minutes can be found at the following google drive doc links until a bet
 
 [Meeting Minutes 21/04/20](https://docs.google.com/document/d/13DGfBmorCefq72LLhrLbP3fikUv1GYevOdDse6ILRXk/edit?usp=sharing)
 
-[Meeting Minutes ](https://docs.google.com/document/d/1j_KFUkDs8ypcJ2crtEq1gBS1RfQdko0pg8mpRc8NYQ8/edit?usp=sharing)
+[Meeting Minutes 24/04/20](https://docs.google.com/document/d/1j_KFUkDs8ypcJ2crtEq1gBS1RfQdko0pg8mpRc8NYQ8/edit?usp=sharing)
 
 [Meeting Minutes](https://docs.google.com/document/d/1_YvQjcAugYgYzL3-mRgw7iqOIjill1jcM9qkx1ui7vg/edit?usp=sharing)
 
