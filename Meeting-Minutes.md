@@ -16,14 +16,14 @@ Meeting minutes can be found at the following google drive doc links until a bet
 
 [Meeting Minutes 21/04/20](https://docs.google.com/document/d/13DGfBmorCefq72LLhrLbP3fikUv1GYevOdDse6ILRXk/edit?usp=sharing)
 
-[1](https://docs.google.com/document/d/1j_KFUkDs8ypcJ2crtEq1gBS1RfQdko0pg8mpRc8NYQ8/edit?usp=sharing)
+[Meeting Minutes ](https://docs.google.com/document/d/1j_KFUkDs8ypcJ2crtEq1gBS1RfQdko0pg8mpRc8NYQ8/edit?usp=sharing)
 
-[2](https://docs.google.com/document/d/1_YvQjcAugYgYzL3-mRgw7iqOIjill1jcM9qkx1ui7vg/edit?usp=sharing)
+[Meeting Minutes](https://docs.google.com/document/d/1_YvQjcAugYgYzL3-mRgw7iqOIjill1jcM9qkx1ui7vg/edit?usp=sharing)
 
-[3](https://docs.google.com/document/d/1KxJobFNUuSEdYUHGPvSLCZZ0MljmMVbATMnj73ZHyYU/edit?usp=sharing)
+[Meeting Minutes](https://docs.google.com/document/d/1KxJobFNUuSEdYUHGPvSLCZZ0MljmMVbATMnj73ZHyYU/edit?usp=sharing)
 
-[4](https://docs.google.com/document/d/1LarNmpKTWsTPhkxIOQClOGIcTWPMSrUCcksLmTDQAd4/edit?usp=sharing)
+[Meeting Minutes](https://docs.google.com/document/d/1LarNmpKTWsTPhkxIOQClOGIcTWPMSrUCcksLmTDQAd4/edit?usp=sharing)
 
-[5](https://docs.google.com/document/d/1YjCWNQ-5gZL2p5z1P5NDtT-fGhys1MhApHBODOUoBBg/edit?usp=sharing)
+[Meeting Minutes](https://docs.google.com/document/d/1YjCWNQ-5gZL2p5z1P5NDtT-fGhys1MhApHBODOUoBBg/edit?usp=sharing)
 
-[6](https://docs.google.com/document/d/17IfiS97RNcUE7uoAghO16g6enY7k0pKe90cG7-4z1gs/edit?usp=sharing)
+[Meeting Minutes](https://docs.google.com/document/d/17IfiS97RNcUE7uoAghO16g6enY7k0pKe90cG7-4z1gs/edit?usp=sharing)
