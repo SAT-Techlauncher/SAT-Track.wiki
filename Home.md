@@ -1,16 +1,16 @@
 Welcome to the SAT-Track wiki! This is where all the documentation relating to our project can be found either using the sidebar or the groupings below.
 
 ### Contents
-* [Statement of Work](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Statement-of-Work)
-* [Project Statement](#2)
-* [Project Software & Source](#3)
-* [Project Documentation](#4)
-* [Audit Pages](#5)
-* [Group Members](#6)
+* [Project Statement](#1)
+* [Project Software & Source](#2)
+* [Project Documentation](#3)
+* [Audit Pages](#3)
+* [Group Members](#4)
 
 ## Project Statement <a id="1"></a>
 
 * [Problem & Requirement](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Problem-&-Requirements)
+* [Statement of Work](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Statement-of-Work)
 * [User Stories](https://github.com/SAT-Techlauncher/SAT-Track/wiki/User-Stories)
 * [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 * [Risk Management](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Risk-Management)
@@ -35,7 +35,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 
 
 
-## Group Members <a id="5"></a>
+## Group Members <a id="4"></a>
 
 * [Group Members](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Group-members)
 * [Gantt Chart](https://github.com/SAT-Techlauncher/SAT-Track/blob/master/Sat_Track%20Gantt%20Chart%2013_5_2020.xlsx)
