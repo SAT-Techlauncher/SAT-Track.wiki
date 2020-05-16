@@ -15,6 +15,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 * [Risk Management](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Risk-Management)
 * [Our Goals](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Our-goals)
+* [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 
 ## Project Software & Source <a id="2"></a>
 
@@ -30,9 +31,13 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Meeting Minutes](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Meeting-Minutes)
 * [Design Document](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Design-Document)
 * [Financial Records](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Financial-Records)
+* [Weekly Reports](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Reports)
 
 
 
 ## Group Members <a id="5"></a>
 
 * [Group Members](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Group-members)
+* [Gantt Chart](https://github.com/SAT-Techlauncher/SAT-Track/blob/master/Sat_Track%20Gantt%20Chart%2013_5_2020.xlsx)
+* [Deliverable](https://github.com/SAT-Techlauncher/SAT-Track/blob/master/Deliverables.docx)
+* [Milestone](https://github.com/SAT-Techlauncher/SAT-Track/blob/master/Milestone.docx)
