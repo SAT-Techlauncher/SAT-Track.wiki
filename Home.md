@@ -15,7 +15,6 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 * [Risk Management](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Risk-Management)
 * [Our Goals](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Our-goals)
-* [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 
 ## Project Software & Source <a id="2"></a>
 
