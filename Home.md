@@ -32,6 +32,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Design Document](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Design-Document)
 * [Financial Records](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Financial-Records)
 * [Weekly Reports](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Reports)
+* [Poster](https://drive.google.com/open?id=1BRjw5VS8lRQ-rbkMAlT4aFJetap6jcgS)
 
 
 
