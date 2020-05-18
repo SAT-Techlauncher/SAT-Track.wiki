@@ -2,7 +2,7 @@
 
 [Back to Audit 3](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Audit3)
 
-## Introduction(Nath)
+## Introduction(Nathaniel)
 
 ## Output(Yuntao & Guopeng)
 * Webpage and GPS
@@ -26,6 +26,6 @@
 * what we have learned through reflection
 * Futrue improvements
 
-## Video presentation plan(Nath)
+## Video presentation plan(Nathaniel)
 * The plan for showcase 
 
