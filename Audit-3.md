@@ -1,3 +1,3 @@
-[Preparation]() 
+[Preparation](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Preparation) 
 
 Slides
