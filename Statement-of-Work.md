@@ -30,9 +30,9 @@ Further work may include:
 Week | Goal
 ---|---
 Week 4|Clarify Hardware Requirements
-Week 9|MVP completed
+Week 12|MVP completed
 
-While we may have other milestones set, the only hard deadlines decided upon were the above.
+Due to shipping delays in relation to COVID-19, the MVP deadline has been extended to Week 12 to reflect this.
 
 ## Timeline
 Our team will perform weekly sprint-like segments of work so as to allow for a variance in work rate. Our progress will be tracked and discussed each week in our weekly team meeting as well as our weekly client meeting. 
