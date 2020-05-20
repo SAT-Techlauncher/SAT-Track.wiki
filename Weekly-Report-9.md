@@ -40,7 +40,7 @@ Tasks	Assigned Members
 
 ## 30s Pitch
 
-	More and More satellites are sent into space each year. Our clients are interested in finding some reliable and accurate ways to receive data from satellites. Now, they use external software that can be inefficient, so they need a quick method so that they can use satellite antenna pointing in the direction they need at any time. Because of the lack of mainframe, we cannot achieve the control of antenna steering. However, the project will provide the client with more complicated data to improve query efficiency. With this improved workflow, we can provide them with more efficient and accurate data analysis
+More and More satellites are sent into space each year. Our clients are interested in finding some reliable and accurate ways to receive data from satellites. Now, they use external software that can be inefficient, so they need a quick method so that they can use satellite antenna pointing in the direction they need at any time. Because of the lack of mainframe, we cannot achieve the control of antenna steering. However, the project will provide the client with more complicated data to improve query efficiency. With this improved workflow, we can provide them with more efficient and accurate data analysis
 
 
 
