@@ -19,7 +19,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 ## Project Software & Source <a id="2"></a>
 
 * [Software Introduction](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Software-Introduction)
-* [How To Use](https://github.com/SAT-Techlauncher/SAT-Track/wiki/How-To-Use)
+* [Installation Guide for Web Application](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Installation-Guide-for-Web-Application)
 
 ## Project Documentation <a id="3"></a>
 
