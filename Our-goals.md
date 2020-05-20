@@ -28,4 +28,4 @@ There are three subsystems of our system:
 
 ### Deployment Plan: 
 
-We plan to use Linux server such as ubuntu or centos as our server system since Linux shows better performance than windows in web security and distributive server if further development requires.
+We chose to use a Linux server as our server system since Linux shows better performance than windows in web security and distributive server if further development requires.
