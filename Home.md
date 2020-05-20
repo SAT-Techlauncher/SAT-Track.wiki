@@ -2,8 +2,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 
 ### Contents
 * [Project Statement](#1)
-* [Project Software & Source](#2)
-* [Project Documentation](#3)
+* [Project Documentation](#2)
 * [Audit Pages](#3)
 * [Group Members](#4)
 
@@ -15,10 +14,6 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Project Stakeholders](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Project-Stakeholders)
 * [Risk Management](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Risk-Management)
 * [Our Goals](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Our-goals)
-
-## Project Software & Source <a id="2"></a>
-
-* [Installation Guide for Web Application](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Installation-Guide-for-Web-Application)
 
 ## Project Documentation <a id="3"></a>
 
@@ -32,6 +27,7 @@ Welcome to the SAT-Track wiki! This is where all the documentation relating to o
 * [Financial Records](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Financial-Records)
 * [Weekly Reports](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Weekly-Reports)
 * [Poster](https://drive.google.com/open?id=1BRjw5VS8lRQ-rbkMAlT4aFJetap6jcgS)
+* [Installation Guide for Web Application](https://github.com/SAT-Techlauncher/SAT-Track/wiki/Installation-Guide-for-Web-Application)
 
 
 
